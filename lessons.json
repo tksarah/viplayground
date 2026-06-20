@@ -1,0 +1,101 @@
+[
+  {
+    "id": "lesson-01",
+    "title": "i でInsertモードに入る",
+    "description": "Normalモードで i を押して、Insertモードに入ってください。",
+    "initialText": "",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 0, "col": 0 },
+    "goalMode": "INSERT",
+    "hint": "画面中央のエディタをクリックしてから i を押します。"
+  },
+  {
+    "id": "lesson-02",
+    "title": "文字を入力する",
+    "description": "i を押して Insertモードに入り、Hello と入力してください。",
+    "initialText": "",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 0, "col": 0 },
+    "goalText": "Hello",
+    "hint": "Insertモードでは、キーボードで押した文字がそのまま入力されます。"
+  },
+  {
+    "id": "lesson-03",
+    "title": "Esc でNormalモードに戻る",
+    "description": "現在はInsertモードです。Esc を押してNormalモードに戻ってください。",
+    "initialText": "Hello",
+    "initialMode": "INSERT",
+    "initialCursor": { "line": 0, "col": 5 },
+    "goalText": "Hello",
+    "goalMode": "NORMAL",
+    "hint": "viでは、入力を終えたら Esc でNormalモードに戻ります。"
+  },
+  {
+    "id": "lesson-04",
+    "title": "h/j/k/l で移動する",
+    "description": "カーソルを2行目の3文字目、つまり f の位置まで移動してください。",
+    "initialText": "abc\ndef\nghi",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 0, "col": 0 },
+    "goalText": "abc\ndef\nghi",
+    "goalCursor": { "line": 1, "col": 2 },
+    "hint": "j で下へ移動し、l で右へ移動します。"
+  },
+  {
+    "id": "lesson-05",
+    "title": "x で1文字削除する",
+    "description": "余分な x を削除して、Hello にしてください。",
+    "initialText": "Hellxo",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 0, "col": 4 },
+    "goalText": "Hello",
+    "goalMode": "NORMAL",
+    "hint": "Normalモードで x を押すと、カーソル位置の1文字を削除できます。"
+  },
+  {
+    "id": "lesson-06",
+    "title": "dd で1行削除する",
+    "description": "remove の行を dd で削除してください。",
+    "initialText": "keep\nremove\nlast",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 1, "col": 0 },
+    "goalText": "keep\nlast",
+    "goalMode": "NORMAL",
+    "hint": "d を2回続けて押すと、カーソルがある行を削除できます。"
+  },
+  {
+    "id": "lesson-07",
+    "title": "yy と p でコピー＆貼り付けする",
+    "description": "repeat me の行をコピーして、下にもう1行貼り付けてください。",
+    "initialText": "repeat me",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 0, "col": 0 },
+    "goalText": "repeat me\nrepeat me",
+    "goalMode": "NORMAL",
+    "hint": "yy で1行コピーし、p でカーソル行の下に貼り付けます。"
+  },
+  {
+    "id": "lesson-08",
+    "title": ":wq を入力する",
+    "description": ":wq を入力して Enter を押し、保存して終了の流れを確認してください。",
+    "initialText": "ready",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 0, "col": 0 },
+    "goalText": "ready",
+    "goalMode": "NORMAL",
+    "requiredCommand": "wq",
+    "hint": ": を押すとCommandモードになります。続けて wq と入力し、Enter を押します。"
+  },
+  {
+    "id": "lesson-09",
+    "title": "総合練習",
+    "description": "pla を play に直し、seed の行をコピーして下に貼り付け、最後に :wq を実行してください。",
+    "initialText": "pla\nseed",
+    "initialMode": "NORMAL",
+    "initialCursor": { "line": 0, "col": 0 },
+    "goalText": "play\nseed\nseed",
+    "goalMode": "NORMAL",
+    "requiredCommand": "wq",
+    "hint": "例: l l a y Esc j yy p :wq Enter の順で進められます。"
+  }
+]
